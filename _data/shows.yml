@@ -1,29 +1,3 @@
-
-- city: Brooklyn
-  place: McCarren Parkhouse
-  datetime: 15 Nov 7:30pm
-  link: https://www.eventbrite.com/e/lo-meintenance-comedy-free-stand-up-comedy-show-tickets-1982606724082?aff=oddtdtcreator
-
-- city: Manhattan
-  place: Broadway Comedy Club
-  datetime: 19 Nov 6:30pm
-  link: https://luma.com/Techcomedynovember
-
-- city: Manhattan
-  place: Upper East Side Comedy Club
-  datetime: 20 Nov 10:00pm
-  link: https://www.eventbrite.com/e/friday-night-comedy-late-night-stand-up-on-the-upper-east-side-tickets-2003863132572
-
-- city: Brooklyn
-  place: Young Ethel's
-  datetime: 25 Nov 7:30pm
-  link: https://www.eventbrite.com/e/we-have-fun-a-weekly-stand-up-show-tickets-208767317667
-
-- city: Manhattan
-  place: St Mark's Comedy Club
-  datetime: 27 Nov 6:30pm
-  link: https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-11-27-1a1e7b0a
-
 - city: Brooklyn
   place: Halyards
   datetime: 1 Dec 8:00pm
@@ -54,10 +28,35 @@
   datetime: 11 Dec 7:00pm
   link: https://www.broadwaycomedyclub.com/shows/2026-12-11-a-asian-stand-up-comedy-show-at-broadway-club-700-pm/
 
+- city: Brooklyn
+  place: BK Made Comedy
+  datetime: 12 Dec 8:00pm
+  link: https://www.bkmadecomedy.com/event-details/saturday-night-best-of-bk-made-8-pm-2026-12-12-20-00
+
+- city: Manhattan
+  place: Black Cat LES
+  datetime: 16 Dec 7:00pm
+  link: https://www.eventbrite.com/e/baby-shoes-comedy-show-tickets-1989025514858
+
+- city: Queens
+  place: Neir’s Tavern
+  datetime: 17 Dec 8:00pm
+  link: https://www.instagram.com/shineboxcomedy/
+
 - city: Manhattan
   place: St Mark's Comedy Club
   datetime: 19 Dec 4:30pm
   link: https://www.stmarkscomedy.com/shows/am-i-the-asshole-comedy-show-2026-12-19-429833a3
+
+- city: Brooklyn
+  place: Bar Bayeux
+  datetime: 20 Dec 8:30pm
+  link: https://www.eventbrite.com/e/free-brooklyn-nyc-standup-comedy-show-post-moves-comedy-every-sunday-tickets-662659320867
+
+- city: Brooklyn
+  place: Flop House Comedy Club
+  datetime: 22 Dec 8:00pm
+  link: https://flophousecomedy.com/d4746cdc-a0b5-45ce-b897-afcb896b1851/event/1e499a08-8eb8-495f-b3ad-943bf46894fa
 
 - city: San Francisco 
   place: Great American Music Hall (SF Sketchfest)
