@@ -58,6 +58,26 @@
   datetime: 22 Dec 8:00pm
   link: https://flophousecomedy.com/d4746cdc-a0b5-45ce-b897-afcb896b1851/event/1e499a08-8eb8-495f-b3ad-943bf46894fa
 
+- city: Manhattan
+  place: St Mark's Comedy Club
+  datetime: 23 Dec 6:30pm
+  link: https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-24-22ce86f2
+
+- city: Manhattan
+  place: St Mark's Comedy Club
+  datetime: 23 Dec 8:30pm
+  link: https://www.stmarkscomedy.com/shows/kosher-chinese-a-christmas-eve-comedy-show-2026-12-24-6ba3e76f
+
+- city: Manhattan
+  place: The Stand
+  datetime: 9 Jan 6:00pm
+  link: https://thestandnyc.com/shows/show/14667/2027-01-09-180000-kyle-lewis-presents-character-select
+
+- city: Manhattan
+  place: Caveat
+  datetime: 17 Jan 2:30pm
+  link: https://caveat.nyc/events/am-i-the-ahole-courtroom-comedy-show-2027-01-17
+
 - city: San Francisco 
   place: Great American Music Hall (SF Sketchfest)
   datetime: 22 Jan 9:30pm
@@ -77,6 +97,11 @@
   place: Punch Line San Francisco (SF Sketchfest)
   datetime: 26 Jan 7:30pm
   link: https://sfsketchfest2027.sched.com/event/2daIM/am-i-the-ahole-courtroom-comedy-show?iframe=no
+
+- city: San Francisco 
+  place: DNA Lounge
+  datetime: 30 Jan 6:30pm
+  link: https://www.dnalounge.com/calendar/2027/01-30a.html
 
 
 
