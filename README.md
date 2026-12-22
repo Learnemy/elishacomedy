@@ -14,3 +14,6 @@ Elisha Tan's comedy homepage.
    - List of Instagram reels URLs
 2. Shows - `_data/shows.yml`
    - List of upcoming shows with places, dates, and links
+3. Featured shows - `_data/featured_shows.yml`
+   - List of featured shows shown as big cards above the shows list.
+     Add as many as needed; set `enabled: false` to hide one.
